@@ -1,0 +1,1 @@
+I attempted to add a ladder object to the game. I watched a Youtube tutorial by Blackthornprod, however I was unable to implement it correctly. The player controller was setup differently in the video, and I do not currently posses the programming skills to correctly merge to tutorial script with the script used from class. 
