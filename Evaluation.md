@@ -1,0 +1,1 @@
+I believe my game is in a good state. I would have liked to add a level of polish, but a lot of things would require a level on knowledge that I don't have yet. 
